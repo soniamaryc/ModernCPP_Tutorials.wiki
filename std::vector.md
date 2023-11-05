@@ -8,10 +8,14 @@ Here is a selection of some of the most commonly used functions and operations a
 ### Initialization:
 
 std::vector<T> v;: Default constructor to create an empty vector of type T.
-
 std::vector<T> v(size, value);: Create a vector of size elements, initialized to value.
-
 std::vector<T> v(otherVector);: Create a copy of another vector.
+
+`std::vector<int> myVector = {1, 2, 3, 4, 5};`
+`myVector.push_back(6);`
+`for (int value: myVector)`
+    `cout <<"Value stored: " << value  << endl;`
+
 
 ### Accessing Elements:
 
